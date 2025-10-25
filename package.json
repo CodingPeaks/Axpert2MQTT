@@ -1,0 +1,18 @@
+{
+  "name": "axpert-query",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "MarcoNardone",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^17.2.3",
+    "inquirer": "^12.9.3",
+    "mqtt": "^5.3.3",
+    "node-hid": "^3.0.0"
+  }
+}
