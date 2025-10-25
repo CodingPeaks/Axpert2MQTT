@@ -1,9 +1,9 @@
 # Axpert2MQTT
-Node.js utility that connects a Voltronic Axpert inverter (via USB HID interface) and publishes its telemetry data to an MQTT broker.
+Node.js utility that connects to a Voltronic Axpert inverter (via USB HID interface) and publishes its telemetry data to an MQTT broker.
 
 I suspect that many of these inverters tend to share the same methods of throwing out telemetry data, so it might even be that this script would work on other models or even brands.
 
-My inverter currently uses a microUSB connector and advertises itself as a HID, so there should be some minor adaptation to be done in case yours has some other type of interfacing.
+My inverter currently uses a microUSB connector and advertises itself as a HID, so there should be some minor adaptation to be done in case yours has some other type of interfacing, like RS232 or RS485.
 
 ### How to
 
